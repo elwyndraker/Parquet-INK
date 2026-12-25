@@ -1,0 +1,16 @@
+node_modules/
+.next/
+.next-admin/
+out/
+next-env.d.ts
+*.tsbuildinfo
+*.log
+.env
+.env.*
+!.env.example
+# Holds every private key and the worker's recovery phrase
+.secrets/
+WALLETS.md
+# Runtime data: uploaded images when no IPFS key is set
+data/
+.claude/

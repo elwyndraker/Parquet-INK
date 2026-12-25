@@ -1,0 +1,12 @@
+# Never upload these (they hold keys and live data).
+.env
+.env.*
+!.env.example
+.secrets/
+WALLETS.md
+data/
+node_modules/
+.next/
+.next-admin/
+.claude/
+*.log

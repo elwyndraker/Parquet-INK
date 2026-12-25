@@ -1,0 +1,42 @@
+{
+  "name": "parquet-ink",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1 -p 3000",
+    "dev:admin": "SERVICE_ROLE=admin next dev -H 127.0.0.1 -p 3001",
+    "build": "next build",
+    "start": "node scripts/start.mjs",
+    "local": "node scripts/start.mjs --local",
+    "worker": "tsx --env-file-if-exists=.env worker/index.ts",
+    "worker:once": "tsx --env-file-if-exists=.env worker/index.ts --once",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "db:migrate": "tsx --env-file-if-exists=.env scripts/db-migrate.ts",
+    "wallets:generate": "tsx scripts/generate-wallets.ts",
+    "stocks:check": "tsx --env-file-if-exists=.env scripts/check-stocks.ts",
+    "rewards:add": "tsx --env-file-if-exists=.env scripts/add-reward-token.ts",
+    "contracts:build": "tsx scripts/compile-contracts.ts",
+    "contracts:deploy": "tsx --env-file-if-exists=.env scripts/deploy-disperse.ts"
+  },
+  "dependencies": {
+    "lightweight-charts": "5.2.1",
+    "next": "^16.3.8",
+    "postgres": "^3.4.10",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "tsx": "^4.23.15",
+    "viem": "^2.31.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "solc": "0.8.28",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}
